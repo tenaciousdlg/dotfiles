@@ -129,8 +129,6 @@ cask "1password-cli"
 cask "alfred"
 # Utility to create and modify archives
 cask "betterzip"
-# Utility that prevents the system from going to sleep
-cask "caffeine"
 # Terminal-based AI coding assistant
 cask "claude-code"
 # Voice and text chat software
@@ -142,16 +140,10 @@ cask "font-source-code-pro"
 cask "iterm2"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-# Quick Look plug-in that renders source code with syntax highlighting
-cask "qlcolorcode"
+# Quick Look extension for source files with syntax highlighting
+cask "syntax-highlight"
 # Quick Look generator for Markdown files
 cask "qlmarkdown"
-# Quick Look plugin to view patch files
-cask "qlprettypatch"
-# Quick Look plugin for plaintext files without an extension
-cask "qlstephen"
-# Quick Look plugin for CSV files
-cask "quicklook-csv"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
 # Music streaming service
@@ -168,8 +160,6 @@ cask "visual-studio-code"
 cask "vlc"
 # Rust-based terminal
 cask "warp"
-# Quick Look plugin for webp files
-cask "webpquicklook"
 go "golang.org/x/tools/cmd/goimports"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"

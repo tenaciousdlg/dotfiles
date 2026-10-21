@@ -36,7 +36,6 @@
     "[github-actions-workflow]": {
         "editor.defaultFormatter": "redhat.vscode-yaml"
     },
-    "workbench.colorTheme": "Night Owl (No Italics)",
     "claudeCode.preferredLocation": "panel",
     "go.toolsManagement.autoUpdate": true,
     "go.vetOnSave": "package",

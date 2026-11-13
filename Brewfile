@@ -7,7 +7,6 @@
 
 tap "derailed/k9s"
 tap "hashicorp/tap", trusted: true
-tap "homebrew/services"
 tap "jesseduffield/lazydocker"
 tap "mongodb/brew", trusted: { formulae: ["mongodb-database-tools", "mongodb-enterprise"] }
 tap "ryanclark/tap"

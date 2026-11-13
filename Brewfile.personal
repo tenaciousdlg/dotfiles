@@ -1,0 +1,12 @@
+# M2 (personal) only. Apply after the shared Brewfile.
+
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
+# Command-line tool for DigitalOcean
+brew "doctl"
+# Voice and text chat software
+cask "discord"
+# Music streaming service
+cask "spotify"
+# Multimedia player
+cask "vlc"

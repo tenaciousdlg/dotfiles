@@ -1,0 +1,18 @@
+# M5 (work, Jamf-managed) only. Apply after the shared Brewfile.
+# prism lives here and ONLY here: personal work never goes through Beams.
+
+tap "webvictim/tap"
+# Automate deployment, configuration, and upgrading
+brew "ansible"
+# Microsoft Azure CLI 2.0
+brew "azure-cli"
+# Eventually consistent, distributed key-value store
+brew "cassandra"
+# Decentralized SQL database with blockchain features
+brew "cql"
+# AI agent toolkit
+brew "pi-coding-agent"
+# Route local AI traffic through Teleport-managed LLM gateways
+brew "webvictim/tap/prism", trusted: true
+# Plugin for AWS CLI to start and end sessions that connect to managed instances
+cask "session-manager-plugin"

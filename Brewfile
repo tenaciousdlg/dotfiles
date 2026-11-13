@@ -1,3 +1,10 @@
+# Both Macs. Apply with the machine's own file too:
+#   brew bundle --file=~/github/dotfiles/Brewfile
+#   brew bundle --file=~/github/dotfiles/Brewfile.personal   # M2, personal
+#   brew bundle --file=~/github/dotfiles/Brewfile.work       # M5, work (Jamf)
+# Split 2026-11-13: one shared snapshot put work-only tools on the personal
+# Mac, prism among them, and personal estate work must never reach Beams.
+
 tap "derailed/k9s"
 tap "hashicorp/tap", trusted: true
 tap "homebrew/services"
@@ -5,34 +12,22 @@ tap "jesseduffield/lazydocker"
 tap "mongodb/brew", trusted: { formulae: ["mongodb-database-tools", "mongodb-enterprise"] }
 tap "ryanclark/tap"
 tap "tenaciousdlg/tap"
+tap "terraform-linters/tap"
 tap "warrensbox/tap", trusted: true
-tap "webvictim/tap"
 # Cryptography and SSL/TLS Toolkit
 brew "openssl@3"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.14"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
-# Automate deployment, configuration, and upgrading
-brew "ansible"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Microsoft Azure CLI 2.0
-brew "azure-cli"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
-# Eventually consistent, distributed key-value store
-brew "cassandra"
-# Cloudflare Tunnel client (formerly Argo Tunnel)
-brew "cloudflared"
-# Decentralized SQL database with blockchain features
-brew "cql"
 # Load/unload environment variables based on $PWD
 brew "direnv"
-# Command-line tool for DigitalOcean
-brew "doctl"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GitHub command-line tool
@@ -73,8 +68,6 @@ brew "neovim"
 brew "nmap"
 # Manage multiple Node.js versions
 brew "nvm"
-# AI agent toolkit
-brew "pi-coding-agent"
 # Fast, disk space efficient package manager
 brew "pnpm"
 # Framework for managing multi-language pre-commit hooks
@@ -85,14 +78,14 @@ brew "qpdf"
 brew "redis"
 # Utility that provides fast incremental file transfer
 brew "rsync"
-# Command-line interface for https://speedtest.net bandwidth tests
-brew "speedtest-cli"
+# Internet speed test against speedtest.net. Replaces speedtest-cli, which
+# Homebrew deprecated (unmaintained upstream) and disables 2027-01-18.
+# The command is `speedtest-go`.
+brew "speedtest-go"
 # Non-interactive SSH password auth
 brew "sshpass"
 # Tool to generate documentation from Terraform modules
 brew "terraform-docs"
-# Linter for Terraform files
-brew "tflint"
 # Command-line tool to switch between Terraform versions
 brew "tfswitch"
 # Your CLI home video recorder
@@ -121,8 +114,6 @@ brew "mongodb/brew/mongodb-community", trusted: true
 brew "ryanclark/tap/statusline", trusted: true
 # Audit reporting CLI for a Teleport cluster (activity, requests, security, compliance)
 brew "tenaciousdlg/tap/teleport-audit-report", trusted: true
-# Route local AI traffic through Teleport-managed LLM gateways
-brew "webvictim/tap/prism", trusted: true
 # Command-line interface for 1Password
 cask "1password-cli"
 # Application launcher and productivity software
@@ -131,33 +122,26 @@ cask "alfred"
 cask "betterzip"
 # Terminal-based AI coding assistant
 cask "claude-code"
-# Voice and text chat software
-cask "discord"
 # Screen colour temperature controller
 cask "flux-app"
 cask "font-source-code-pro"
 # Terminal emulator as alternative to Apple's Terminal app
 cask "iterm2"
+# Linter for Terraform files. Left homebrew-core in 2026; the project's README
+# now installs it as a cask from its own tap.
+cask "terraform-linters/tap/tflint"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Quick Look extension for source files with syntax highlighting
 cask "syntax-highlight"
 # Quick Look generator for Markdown files
 cask "qlmarkdown"
-# Plugin for AWS CLI to start and end sessions that connect to managed instances
-cask "session-manager-plugin"
-# Music streaming service
-cask "spotify"
 # Application for inspecting installer packages
 cask "suspicious-package"
 # The tfswitch command lets you switch between terraform versions.
 cask "warrensbox/tap/tfswitch"
-# Virtualization tool
-cask "virtualbuddy"
 # Open-source code editor
 cask "visual-studio-code"
-# Multimedia player
-cask "vlc"
 # Rust-based terminal
 cask "warp"
 go "golang.org/x/tools/cmd/goimports"

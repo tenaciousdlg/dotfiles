@@ -80,7 +80,7 @@ brew "redis"
 brew "rsync"
 # Internet speed test against speedtest.net. Replaces speedtest-cli, which
 # Homebrew deprecated (unmaintained upstream) and disables 2027-01-18.
-# The command is `speedtest-go`.
+# Same command as before: it installs `speedtest` (and conflicts with speedtest-cli).
 brew "speedtest-go"
 # Non-interactive SSH password auth
 brew "sshpass"

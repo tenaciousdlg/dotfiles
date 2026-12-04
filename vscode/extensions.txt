@@ -1,7 +1,6 @@
 anthropic.claude-code
 astro-build.astro-vscode
 cassiebreviu.teleport-beams
-continue.continue
 dbaeumer.vscode-eslint
 docker.docker
 dsznajder.es7-react-js-snippets

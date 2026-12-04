@@ -48,8 +48,8 @@ Three Brewfiles, split 2026-11-13 so work-only tools (`prism` above all)
 never land on the personal Mac:
 
 - `Brewfile` — both Macs
-- `Brewfile.personal` — the M2 (personal)
-- `Brewfile.work` — the M5 (work, Jamf-managed)
+- `Brewfile.personal` — the M5 Air (personal)
+- `Brewfile.work` — the M5 Pro (work, company-managed via Jamf)
 
 Edit them by hand. `brew bundle dump` writes ONE file of everything installed,
 so dumping over `Brewfile` would undo the split; dump to a scratch file and
@@ -58,7 +58,7 @@ snapshot (`code --list-extensions > vscode/extensions.txt`). On a new Mac:
 
 ```bash
 brew bundle --file=~/github/dotfiles/Brewfile
-brew bundle --file=~/github/dotfiles/Brewfile.personal   # or Brewfile.work on the M5
+brew bundle --file=~/github/dotfiles/Brewfile.personal   # or Brewfile.work on the M5 Pro
 xargs -L1 code --install-extension < ~/github/dotfiles/vscode/extensions.txt
 go install golang.org/x/tools/cmd/goimports@latest golang.org/x/tools/gopls@latest honnef.co/go/tools/cmd/staticcheck@latest
 npm install -g repomix

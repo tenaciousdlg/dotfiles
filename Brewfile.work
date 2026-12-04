@@ -1,4 +1,4 @@
-# M5 (work, Jamf-managed) only. Apply after the shared Brewfile.
+# M5 Pro (work, Jamf-managed) only. Apply after the shared Brewfile.
 # prism lives here and ONLY here: personal work never goes through Beams.
 
 tap "webvictim/tap"

@@ -1,7 +1,7 @@
 # Both Macs. Apply with the machine's own file too:
 #   brew bundle --file=~/github/dotfiles/Brewfile
-#   brew bundle --file=~/github/dotfiles/Brewfile.personal   # M2, personal
-#   brew bundle --file=~/github/dotfiles/Brewfile.work       # M5, work (Jamf)
+#   brew bundle --file=~/github/dotfiles/Brewfile.personal   # M5 Air, personal
+#   brew bundle --file=~/github/dotfiles/Brewfile.work       # M5 Pro, work (Jamf)
 # Split 2026-11-13: one shared snapshot put work-only tools on the personal
 # Mac, prism among them, and personal estate work must never reach Beams.
 

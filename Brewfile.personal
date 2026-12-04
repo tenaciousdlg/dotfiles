@@ -1,4 +1,4 @@
-# M2 (personal) only. Apply after the shared Brewfile.
+# M5 Air (personal) only. Apply after the shared Brewfile.
 
 # Cloudflare Tunnel client (formerly Argo Tunnel)
 brew "cloudflared"

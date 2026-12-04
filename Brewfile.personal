@@ -4,6 +4,10 @@
 brew "cloudflared"
 # Command-line tool for DigitalOcean
 brew "doctl"
+# Cloudflare One (WARP) client, enrolled in the dlg Zero Trust team. It is how
+# this Mac reaches the home LAN (and *.localdomain) through the hollowtree tunnel
+# when away; see cloudflare-infra/warp-device-profile.tf.
+cask "cloudflare-warp"
 # Voice and text chat software
 cask "discord"
 # Music streaming service
